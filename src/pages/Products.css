@@ -1,0 +1,42 @@
+
+.products-page {
+  min-height: 80vh;
+  background: #f8faf7;
+}
+
+.products-page h1 {
+  color: #198754;
+  font-weight: bold;
+}
+
+.category-buttons button {
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 600;
+}
+
+.product-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.product-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.product-card .card-title {
+  font-weight: bold;
+}
+
+.product-card .card-text {
+  color: #666;
+  min-height: 45px;
+}

@@ -1,0 +1,26 @@
+
+.contact-page {
+  min-height: 80vh;
+  padding: 60px 20px;
+  background: #f8faf7;
+}
+
+.contact-page h1 {
+  color: #198754;
+  font-weight: bold;
+}
+
+.contact-form {
+  max-width: 550px;
+  margin: 35px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+.contact-form label {
+  margin-top: 15px;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
